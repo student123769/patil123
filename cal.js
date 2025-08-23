@@ -2,7 +2,7 @@ function calculate(){
         const num1 = parseFloat(document.getElementById("num1").value);
         const num2 = parseFloat(document.getElementById("num2").value);
         const operator = document.getElementById("operator").value;
-        const out =  document.getElementById("result").value;
+        const out =  document.getElementById("result");
         if(Number.isNaN(num1) || Number.isNaN(num2)){
             out.textContent = "Please enter both number.";
             return;
